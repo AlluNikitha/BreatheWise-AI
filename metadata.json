@@ -1,0 +1,6 @@
+{
+  "name": "BreatheWise AI",
+  "description": "Your Personal Air Quality and Sustainable Living Assistant powered by Gemini AI and live Open-Meteo atmospheric data.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
