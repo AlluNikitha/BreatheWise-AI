@@ -17,6 +17,8 @@ BreatheWise AI addresses every part of this challenge with:
 
 ---
 
+Live Demo : https://breathewise-ai-2.ai.studio
+
 ## Key Features
 
 ### 1. Overview Dashboard
